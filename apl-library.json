@@ -1,0 +1,20 @@
+{
+  "name": "expiringdict",
+  "package": "expiringdict",
+  "version": "1.0.0",
+  "title": "مكتبة expiringdict — مكتبة expiringdict للغة APL للغة APL",
+  "description": "مكتبة expiringdict للغة APL. كلمات عربية للغة APL تلف حزمة expiringdict.",
+  "entry": "expiringdict_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "expiringdict"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "expiringdict"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-expiringdict"
+}
